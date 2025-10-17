@@ -1,0 +1,76 @@
+{
+    "products": [
+        {
+            "id": "1",
+            "name": "Wireless Headphones",
+            "category": "Electronics",
+            "price": 59.99,
+            "stock": 25,
+            "image": "https://images.unsplash.com/photo-1585386959984-a41552231693",
+            "description": "Bluetooth over-ear headphones with noise cancellation and 20-hour battery life."
+        },
+        {
+            "id": "2",
+            "name": "Smart Watch",
+            "category": "Electronics",
+            "price": 129.99,
+            "stock": 40,
+            "image": "https://images.unsplash.com/photo-1516574187841-cb9cc2ca948b",
+            "description": "Fitness and health tracking smartwatch with heart rate monitor."
+        },
+        {
+            "id": "3",
+            "name": "Leather Backpack",
+            "category": "Fashion",
+            "price": 89.99,
+            "stock": 15,
+            "image": "https://images.unsplash.com/photo-1526170375885-4d8ecf77b99f",
+            "description": "Stylish genuine leather backpack for everyday use."
+        },
+        {
+            "id": "4",
+            "name": "Running Shoes",
+            "category": "Sports",
+            "price": 74.99,
+            "stock": 30,
+            "image": "https://images.unsplash.com/photo-1606813902881-9b1d7d4f7e6c",
+            "description": "Lightweight and breathable running shoes for men and women."
+        },
+        {
+            "id": "5",
+            "name": "Ceramic Coffee Mug",
+            "category": "Home & Kitchen",
+            "price": 14.99,
+            "stock": 50,
+            "image": "https://images.unsplash.com/photo-1517685352821-92cf88aee5a5",
+            "description": "Matte finish ceramic mug, perfect for coffee or tea."
+        },
+        {
+            "id": "6",
+            "name": "Mechanical Keyboard",
+            "category": "Computers",
+            "price": 99.99,
+            "stock": 20,
+            "image": "https://images.unsplash.com/photo-1587202372775-98907c57a1a0",
+            "description": "RGB mechanical keyboard with blue switches and metal frame."
+        },
+        {
+            "id": "7",
+            "name": "Office Chair",
+            "category": "Furniture",
+            "price": 199.99,
+            "stock": 10,
+            "image": "https://images.unsplash.com/photo-1598300053650-54b9f2d7d3d8",
+            "description": "Ergonomic office chair with adjustable height and lumbar support."
+        },
+        {
+            "id": "8",
+            "name": "Portable Speaker",
+            "category": "Electronics",
+            "price": 45.99,
+            "stock": 35,
+            "image": "https://images.unsplash.com/photo-1585386959984-a41552231693",
+            "description": "Waterproof Bluetooth speaker with deep bass and 12-hour playtime."
+        }
+    ]
+}
